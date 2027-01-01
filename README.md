@@ -29,8 +29,8 @@ C++
 
 | Metric | Progress |
 |---|---:|
-| Problems Solved | 5 |
-| Easy | 4 |
+| Problems Solved | 6 |
+| Easy | 5 |
 | Medium | 1 |
 | Hard | 0 |
 
